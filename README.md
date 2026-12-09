@@ -1,42 +1,31 @@
 # ⚡ Svitlo
 
-**График отключений электроэнергии под рукой — прямо на компьютере.**  
-**Electricity outage schedules, right on your desktop.**
+Виджет для Windows, который показывает график отключений света.
 
-[⬇️ Скачать для Windows / Download for Windows](https://github.com/kyroichi/svitlo/releases/latest/download/Svitlo.exe) · [Все версии / All releases](https://github.com/kyroichi/svitlo/releases)
+[**⬇️ Скачать Svitlo.exe**](https://github.com/kyroichi/svitlo/releases/latest/download/Svitlo.exe)
 
----
+![Превью Svitlo](svitlo-preview.png)
 
-## Русский
+## Как пользоваться
 
-Svitlo — компактный виджет для Windows, который помогает следить за графиком отключений электроэнергии. Добавьте нужное место и выберите свою группу, чтобы быстро смотреть расписание.
+1. Скачайте и запустите Svitlo.exe.
+2. Выберите свой город и группу.
+3. Смотрите график прямо на компьютере.
 
-### Как начать
+Для обновления графика нужен интернет. Доступность данных зависит от региона. Графики могут меняться, поэтому важную информацию лучше проверить у своего поставщика электроэнергии.
 
-1. [Скачайте Svitlo.exe](https://github.com/kyroichi/svitlo/releases/latest/download/Svitlo.exe).
-2. Запустите файл.
-3. Выберите населённый пункт и группу отключений в приложении.
-
-Приложение работает на Windows; его интерфейс на украинском языке. Для получения актуального расписания нужно подключение к интернету. Доступность графиков зависит от региона и источников данных. При важных решениях сверяйтесь с информацией своего оператора: графики могут измениться, а фактические отключения — отличаться от плановых.
-
-Svitlo использует Microsoft Edge WebView2 Runtime. Если на компьютере его нет, может потребоваться [установить WebView2](https://developer.microsoft.com/microsoft-edge/webview2/).
+Если приложение не запускается, может понадобиться [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 ## English
 
-Svitlo is a compact Windows widget that helps you keep track of electricity outage schedules. Add a location and choose your outage group to check the schedule at a glance.
+Svitlo is a Windows widget for checking electricity outage schedules.
 
-### Getting started
+[**⬇️ Download Svitlo.exe**](https://github.com/kyroichi/svitlo/releases/latest/download/Svitlo.exe)
 
-1. [Download Svitlo.exe](https://github.com/kyroichi/svitlo/releases/latest/download/Svitlo.exe).
-2. Run the file.
-3. Choose your location and outage group in the app.
+Download and run the file, then choose your city and outage group. An internet connection is needed to update the schedule. Availability depends on the region. Schedules can change, so check important details with your electricity provider.
 
-The app runs on Windows and its interface is in Ukrainian. An internet connection is needed to retrieve up-to-date schedules. Availability depends on the region and data sources. For important decisions, check with your electricity provider: schedules can change, and actual outages may differ from planned ones.
+If the app does not start, you may need [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 
-Svitlo uses Microsoft Edge WebView2 Runtime. If it is missing from your computer, you may need to [install WebView2](https://developer.microsoft.com/microsoft-edge/webview2/).
+[Все версии / All releases](https://github.com/kyroichi/svitlo/releases)
 
----
-
-**First public release:** v1.0.0 · [Download and release notes](https://github.com/kyroichi/svitlo/releases/tag/v1.0.0)
-
-This repository currently distributes the Windows application; the source code for this build is not included.
+Исходный код этой сборки пока не опубликован. / Source code for this build is not published yet.
